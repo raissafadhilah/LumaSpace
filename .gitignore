@@ -1,0 +1,15 @@
+/config/database.php
+/assets/uploads/profiles/*
+!/assets/uploads/profiles/.gitkeep
+
+.env
+.env.*
+
+*.log
+*.tmp
+
+.DS_Store
+Thumbs.db
+desktop.ini
+
+.vscode/
